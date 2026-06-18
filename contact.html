@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — Esakki Vinoth</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <div class="page-bg"></div>
+
+    <header class="site-header">
+      <div class="container site-nav">
+        <a class="logo" href="index.html">Esakki</a>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">Biography</a>
+          <a href="sample.html">Portfolio</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="glass-card contact-panel">
+        <div>
+          <span class="eyebrow">Get in touch</span>
+          <h1>Contact <strong>Esakki</strong></h1>
+          <p>Whether you want to collaborate on UI design, share feedback, or learn more about my work, I'm available to connect.</p>
+          <div class="contact-details">
+            <div>
+              <span>Email</span>
+              <strong>esakki@example.com</strong>
+            </div>
+            <div>
+              <span>Phone</span>
+              <strong>+91 12345 67890</strong>
+            </div>
+          </div>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label>Name<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button type="submit" class="btn">Send message</button>
+          <div id="formResult" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 Esakki Vinoth</div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

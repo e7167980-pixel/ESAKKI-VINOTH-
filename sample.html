@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sample — MySite</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Page-specific samples styles */
+        .sample-hero{background:linear-gradient(180deg,#e7eff122,#ffffff);padding:2rem 0;text-align:center}
+        .sample-hero h1{color:#b21a1a;margin:0 0 .5rem}
+        .sample-hero p{color:#4a4a4a;max-width:800px;margin:0.5rem auto}
+        .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:1rem}
+        .gallery img{width:100%;height:180px;object-fit:cover;border-radius:8px;display:block}
+        @media(min-width:900px){.gallery img{height:220px}}
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">MySite</h1>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="sample-hero">
+            <h1>Esakki Vinoth</h1>
+            <p>Nature is the most beautiful thing in the world. It is a source of inspiration and a reminder of the beauty and wonder around us. Nature provides clean air, water, and food, and is home to a vast array of plants and animals.</p>
+            <p>My name is Esakki Vinoth. I am from V.K. Puram.</p>
+        </section>
+
+        <section aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">Gallery</h2>
+            <p>If images do not appear, place the image files in the same folder as this page.</p>
+            <div class="gallery">
+                <figure>
+                    <img src="website.jpg" alt="Website preview illustration">
+                </figure>
+                <figure>
+                    <img src="sunflower.jpg" alt="Sunflower close-up">
+                </figure>
+                <figure>
+                    <img src="Red_Kitten_01.jpg" alt="Red kitten portrait">
+                </figure>
+                <figure>
+                    <img src="2fc9aae8be8f6db10e52f7e15bfdd771.jpg" alt="Landscape photo">
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">© 2026 MySite</div>
+    </footer>
+
+</body>
+</html>
